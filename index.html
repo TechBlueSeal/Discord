@@ -1,1 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adquira Seu eBook Completo</title>
+    <style>
+        /* Reset e Definições Gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
 
+        body {
+            background-color: #f9fafb;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Seção Principal (Hero) */
+        .hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0d9488 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Botão de Chamada para Ação (CTA) */
+        .btn-cta {
+            display: inline-block;
+            background-color: #10b981;
+            color: white;
+            padding: 18px 36px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn-cta:hover {
+            background-color: #059669;
+            transform: scale(1.05);
+        }
+
+        /* Seção de Conteúdo (Duas Colunas) */
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 50px;
+            align-items: center;
+        }
+
+        .content-left {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .content-right {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        /* Representação Visual do Ebook (Mockup) */
+        .ebook-cover {
+            width: 280px;
+            height: 380px;
+            background: linear-gradient(45deg, #3b82f6, #1d4ed8);
+            margin: 0 auto;
+            border-radius: 5px 15px 15px 5px;
+            box-shadow: -10px 10px 20px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.5rem;
+            border-left: 10px solid #1e3a8a;
+            padding: 20px;
+        }
+
+        /* Benefícios */
+        .benefits-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .benefits-list li {
+            margin-bottom: 15px;
+            position: relative;
+            padding-left: 30px;
+            font-size: 1.1rem;
+        }
+
+        .benefits-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Seção de Garantia e Segurança */
+        .trust-section {
+            background-color: #f3f4f6;
+            padding: 40px 0;
+            margin-top: 60px;
+            text-align: center;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .badge {
+            background: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 0.9rem;
+            color: #6b7280;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .main-content { flex-direction: column-reverse; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho Principal -->
+    <section class="hero">
+        <div class="container">
+            <h1>Descubra o Método Passo a Passo Neste eBook Exclusivo</h1>
+            <p>Aprenda as melhores estratégias práticas para alcançar seus objetivos de forma rápida, simplificada e direto ao ponto.</p>
+            <a href="https://pay.hotmart.com/A87932940H?checkoutMode=10&bid=1779917494427" class="btn-cta">QUERO GARANTIR MEU ACESSO AGORA</a>
+        </div>
+    </section>
+
+    <!-- Conteúdo do Produto -->
+    <main class="container">
+        <div class="main-content">
+            
+            <!-- Coluna da Esquerda: Detalhes e Benefícios -->
+            <div class="content-left">
+                <h2>O que você vai aprender com este material?</h2>
+                <p style="margin-top: 10px; color: #4b5563;">Este guia foi desenvolvido detalhadamente para quem busca resultados reais sem enrolação.</p>
+                
+                <ul class="benefits-list">
+                    <li><strong>Conteúdo Prático:</strong> Técnicas validadas prontas para aplicação imediata.</li>
+                    <li><strong>Acesso Vitalício:</strong> Baixe o arquivo e estude no seu próprio ritmo, onde e quando quiser.</li>
+                    <li><strong>Leitura Dinâmica:</strong> Formatação visual pensada para uma leitura agradável em celulares, tablets ou computadores.</li>
+                    <li><strong>Bônus Inclusos:</strong> Material complementar exclusivo para acelerar seu aprendizado.</li>
+                </ul>
+            </div>
+
+            <!-- Coluna da Direita: Imagem Ilustrativa -->
+            <div class="content-right">
+                <!-- Mockup visual do eBook (Simulação de capa) -->
+                <div class="ebook-cover">
+                    EBOOK<br>EXCLUSIVO
+                </div>
+                <p style="margin-top: 20px; font-weight: bold; color: #1e3a8a;">Disponível para download imediato após a compra</p>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Seção de Confiança -->
+    <section class="trust-section">
+        <div class="container">
+            <h2>Sua compra está 100% Segura</h2>
+            <p style="color: #4b5563; max-width: 600px; margin: 10px auto 0 auto;">O pagamento é processado pela Hotmart, a maior plataforma de produtos digitais da América Latina.</p>
+            
+            <div class="trust-badges">
+                <div class="badge">🔒 Ambiente Seguro</div>
+                <div class="badge">📥 Entrega Imediata por E-mail</div>
+                <div class="badge">💳 Várias Formas de Pagamento</div>
+            </div>
+            
+            <div style="margin-top: 40px;">
+                <a href="https://pay.hotmart.com/A87932940H?checkoutMode=10&bid=1779917494427" class="btn-cta">COMPRAR EBOOK COM SEGURANÇA</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Todos os direitos reservados. Este site não é afiliado às plataformas de anúncios de terceiros.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
